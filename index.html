@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LOOK UP DANCHEONG · 고개를 들어, 단청</title>
+<meta name="description" content="Eight palace dancheong patterns, seen from below. National Palace Museum of Korea, Feb 12 – Apr 18, 2027.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><a class="logo" href="#top"><i></i>DANCHEONG</a><ul><li><a href="#about">Exhibition</a></li><li><a href="works.html">Works</a></li><li><a href="#contact">Visit</a></li><li><a class="lang" href="ko.html">KR / EN</a></li></ul></header>
+<section class="hero" id="top">
+  <div class="bg" style="background-image:url(img/hero1.jpg)"></div><div class="tint"></div>
+  <div class="title" style="--x:263;--y:439;--w:1246"><img src="svg/hero-title-en.svg" alt="LOOK UP DANCHEONG · 고개를 들어, 단청"></div>
+  <div class="meta"><img src="svg/hero-meta-en.svg" alt="Eight palace patterns, seen from below · Feb 12 – Apr 18, 2027 · National Palace Museum of Korea"></div>
+</section>
+<section class="hero">
+  <div class="bg" style="background-image:url(img/hero2.jpg)"></div><div class="tint"></div>
+  <div class="title" style="--x:263;--y:439;--w:1246"><img src="svg/hero-title-en.svg" alt=""></div>
+  <div class="meta"><img src="svg/hero-meta-en.svg" alt=""></div>
+</section>
+<section class="hero">
+  <div class="bg" style="background-image:url(img/hero3.jpg)"></div><div class="tint"></div>
+  <div class="title" style="--x:263;--y:439;--w:1246"><img src="svg/hero-title-en.svg" alt=""></div>
+  <div class="meta"><img src="svg/hero-meta-en.svg" alt=""></div>
+</section>
+<section class="hero">
+  <div class="bg" style="background-image:url(img/hero4.jpg)"></div><div class="tint"></div>
+  <div class="title" style="--x:263;--y:439;--w:1246"><img src="svg/hero-title-en.svg" alt=""></div>
+  <div class="meta"><img src="svg/hero-meta-en.svg" alt=""></div>
+</section>
+<section class="hero">
+  <div class="bg" style="background-image:url(img/hero5.jpg)"></div><div class="tint"></div>
+  <div class="title" style="--x:263;--y:439;--w:1246"><img src="svg/hero-title-en.svg" alt=""></div>
+  <div class="meta"><img src="svg/hero-meta-en.svg" alt=""></div>
+</section>
+<section class="about" id="about"><div class="k">ABOUT</div>
+  <p>Dancheong is the colour painted onto Korea's wooden buildings. It protects the timber from wind, rain and insects, and shows the rank of the building it covers. Find eight patterns from the palaces across three rooms.</p></section>
+<section class="contact" id="contact">
+  <div class="col">
+    <div class="blk"><h3>EXHIBITION OFFICE</h3><p>LOOK UP DANCHEONG<br>National Palace Museum of Korea<br>12 Hyoja-ro, Jongno-gu<br>Seoul 03045, Korea</p></div>
+    <div class="blk"><h3>CONTACT</h3><p>T: +82 2 3701 7500</p><p><a href="mailto:hello@lookupdancheong.com">hello@lookupdancheong.com</a></p></div>
+  </div>
+  <div class="col">
+    <div class="blk"><h3>EXHIBITION SPACE &amp; OPENING HOURS</h3><p>Special Exhibition Gallery</p>
+      <p><a href="https://maps.google.com/?q=National+Palace+Museum+of+Korea" target="_blank" rel="noopener">12 Hyoja-ro, Jongno-gu, Seoul</a></p>
+      <p>Tuesday – Sunday: 10:00–18:00<br>Closed on Mondays</p><p class="light">Last entry 30 minutes before closing.</p></div>
+    <div class="blk"><h3>GETTING THERE</h3><p>Gyeongbokgung Station, Line 3, Exit 5</p></div>
+  </div>
+  <div class="col">
+    <div class="blk"><h3>ADMISSION</h3><p>Free admission to the exhibition for all visitors</p></div>
+    <div class="blk"><h3>EXTERNAL LINKS</h3><p><a href="#" target="_blank" rel="noopener">Instagram</a></p><p><a href="#">Newsletter</a></p>
+      <p><a href="https://www.gogung.go.kr" target="_blank" rel="noopener">National Palace Museum of Korea</a></p></div>
+  </div>
+</section>
+<footer class="foot">© 2027 LOOK UP DANCHEONG</footer>
+<script>
+  const heroes=[...document.querySelectorAll('.hero')];
+  function update(){const vh=innerHeight,y=scrollY;heroes.forEach((h,i)=>h.classList.toggle('in',i<=Math.floor((y+vh*.6)/vh)));}
+  addEventListener('scroll',update,{passive:true});addEventListener('resize',update);update();
+</script>
+</body>
+</html>

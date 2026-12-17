@@ -9,7 +9,8 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="nav"><a class="logo" href="#top"><i></i>DANCHEONG</a><ul><li><a href="#about">Exhibition</a></li><li><a href="works.html">Works</a></li><li><a href="#contact">Visit</a></li><li><a class="lang" href="ko.html">KR / EN</a></li></ul></header>
+<div class="intro" id="intro" aria-hidden="true"><div class="vf" id="vf"></div><div class="ct" id="ct">01 / 08</div><div class="wm">DANCHEONG</div><button class="skip" id="skip">Skip →</button></div>
+<header class="nav"><a class="logo" href="#top"><i></i>DANCHEONG</a><ul><li><a href="index.html" class="on">Home</a></li><li><a href="exhibition.html">Exhibition</a></li><li><a href="works.html">Works</a></li><li><a href="visit.html">Visit</a></li><li><a href="type.html">Type</a></li><li><a class="lang" href="ko.html">KR / EN</a></li></ul></header>
 <section class="hero" id="top">
   <div class="bg" style="background-image:url(img/hero1.jpg)"></div><div class="tint"></div>
   <div class="title" style="--x:263;--y:439;--w:1246"><img src="svg/hero-title-en.svg" alt="LOOK UP DANCHEONG · 고개를 들어, 단청"></div>
@@ -38,6 +39,7 @@
 <section class="about" id="about"><div class="k">ABOUT</div>
   <p>Dancheong is the colour painted onto Korea's wooden buildings. It protects the timber from wind, rain and insects, and shows the rank of the building it covers. Find eight patterns from the palaces across three rooms.</p></section>
 <section class="contact" id="contact">
+  <div class="infolab">INFO</div>
   <div class="col">
     <div class="blk"><h3>EXHIBITION OFFICE</h3><p>LOOK UP DANCHEONG<br>National Palace Museum of Korea<br>12 Hyoja-ro, Jongno-gu<br>Seoul 03045, Korea</p></div>
     <div class="blk"><h3>CONTACT</h3><p>T: +82 2 3701 7500</p><p><a href="mailto:hello@lookupdancheong.com">hello@lookupdancheong.com</a></p></div>
@@ -59,6 +61,24 @@
   const heroes=[...document.querySelectorAll('.hero')];
   function update(){const vh=innerHeight,y=scrollY;heroes.forEach((h,i)=>h.classList.toggle('in',i<=Math.floor((y+vh*.6)/vh)));}
   addEventListener('scroll',update,{passive:true});addEventListener('resize',update);update();
+
+(function(){
+  const el=document.getElementById('intro'); if(!el) return;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce||sessionStorage.getItem('introSeen')){el.remove();return;}
+  document.body.classList.add('intro-on');
+  const imgs=[1,2,3,4,5,6,7,8].map(n=>'img/0'+n+'.jpg'); imgs.forEach(s=>{const i=new Image();i.src=s;});
+  const vf=document.getElementById('vf'), ct=document.getElementById('ct'); const T=[];
+  const at=(ms,f)=>T.push(setTimeout(f,ms));
+  at(200,()=>el.classList.add('pop'));
+  imgs.forEach((s,i)=>at(1000+i*260,()=>{vf.style.backgroundImage='url('+s+')';ct.textContent='0'+(i+1)+' / 08';el.classList.add('count');}));
+  at(3200,()=>el.classList.add('dot'));
+  at(3700,()=>el.classList.add('logo'));
+  at(5900,done);
+  function done(){T.forEach(clearTimeout);sessionStorage.setItem('introSeen','1');el.classList.add('lift');document.body.classList.remove('intro-on');setTimeout(()=>el.remove(),1000);}
+  document.getElementById('skip').addEventListener('click',done);
+  el.addEventListener('click',e=>{if(e.target===el)done();});
+})();
 </script>
 </body>
 </html>

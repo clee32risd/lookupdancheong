@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LOOK UP DANCHEONG · 고개를 들어, 단청</title>
+<meta name="description" content="궁궐의 여덟 단청 문양. 국립고궁박물관, 2027. 2. 12 – 4. 18.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="intro" id="intro" aria-hidden="true"><div class="vf" id="vf"></div><div class="ct" id="ct">01 / 08</div><div class="wm">DANCHEONG</div><button class="skip" id="skip">건너뛰기 →</button></div>
+<header class="nav"><a class="logo" href="#top"><i></i>DANCHEONG</a><ul><li><a href="ko.html" class="on">홈</a></li><li><a href="exhibition-ko.html">전시</a></li><li><a href="works-ko.html">작품</a></li><li><a href="visit-ko.html">관람 안내</a></li><li><a href="type-ko.html">서체</a></li><li><a class="lang" href="index.html">English</a></li></ul></header>
+<section class="hero" id="top">
+  <div class="bg" style="background-image:url(img/hero1.jpg)"></div><div class="tint"></div>
+  <div class="title" style="--x:506;--y:447;--w:715"><img src="svg/hero-title-ko.svg" alt="고개를 들어, 단청 · 궁궐의 여덟 문양"></div>
+  <div class="meta"><img src="svg/hero-meta-ko.svg" alt="아래에서 보는 8개의 패턴 · 2027. 2. 12 – 4. 18 · 국립고궁박물관"></div>
+</section>
+<section class="hero">
+  <div class="bg" style="background-image:url(img/hero2.jpg)"></div><div class="tint"></div>
+  <div class="title" style="--x:506;--y:447;--w:715"><img src="svg/hero-title-ko.svg" alt=""></div>
+  <div class="meta"><img src="svg/hero-meta-ko.svg" alt=""></div>
+</section>
+<section class="hero">
+  <div class="bg" style="background-image:url(img/hero3.jpg)"></div><div class="tint"></div>
+  <div class="title" style="--x:506;--y:447;--w:715"><img src="svg/hero-title-ko.svg" alt=""></div>
+  <div class="meta"><img src="svg/hero-meta-ko.svg" alt=""></div>
+</section>
+<section class="hero">
+  <div class="bg" style="background-image:url(img/hero4.jpg)"></div><div class="tint"></div>
+  <div class="title" style="--x:506;--y:447;--w:715"><img src="svg/hero-title-ko.svg" alt=""></div>
+  <div class="meta"><img src="svg/hero-meta-ko.svg" alt=""></div>
+</section>
+<section class="hero">
+  <div class="bg" style="background-image:url(img/hero5.jpg)"></div><div class="tint"></div>
+  <div class="title" style="--x:506;--y:447;--w:715"><img src="svg/hero-title-ko.svg" alt=""></div>
+  <div class="meta"><img src="svg/hero-meta-ko.svg" alt=""></div>
+</section>
+<section class="about" id="about"><div class="k">전시 소개</div>
+  <p class="ko">단청은 목조 건축에 색을 입히는<br>우리 고유의 장식입니다.<br>나무를 비바람과 벌레로부터 지키고,<br>건물의 격을 드러냅니다.<br>궁궐에서 찾은 여덟 개의 문양을<br>세 개의 방에서 만나 보세요.</p></section>
+<section class="contact" id="contact">
+  <div class="infolab">정보</div>
+  <div class="col">
+    <div class="blk"><h3>전시 사무국</h3><p>고개를 들어, 단청<br>국립고궁박물관<br>서울특별시 종로구 효자로 12<br>(우) 03045</p></div>
+    <div class="blk"><h3>연락처</h3><p>전화 02-3701-7500</p><p><a href="mailto:hello@lookupdancheong.com">hello@lookupdancheong.com</a></p></div>
+  </div>
+  <div class="col">
+    <div class="blk"><h3>전시 공간 및 관람 시간</h3><p>국립고궁박물관 기획전시실</p>
+      <p><a href="https://map.naver.com/p/search/국립고궁박물관" target="_blank" rel="noopener">서울 종로구 효자로 12</a></p>
+      <p>화요일 – 일요일 10:00–18:00<br>매주 월요일 휴관</p><p class="light">관람 종료 30분 전까지 입장할 수 있습니다.</p></div>
+    <div class="blk"><h3>오시는 길</h3><p>지하철 3호선 경복궁역 5번 출구</p></div>
+  </div>
+  <div class="col">
+    <div class="blk"><h3>관람료</h3><p>모든 관람객 무료 입장</p></div>
+    <div class="blk"><h3>외부 링크</h3><p><a href="#" target="_blank" rel="noopener">인스타그램</a></p><p><a href="#">뉴스레터</a></p>
+      <p><a href="https://www.gogung.go.kr" target="_blank" rel="noopener">국립고궁박물관 누리집</a></p></div>
+  </div>
+</section>
+<footer class="foot">© 2027 고개를 들어, 단청</footer>
+<script>
+  const heroes=[...document.querySelectorAll('.hero')];
+  function update(){const vh=innerHeight,y=scrollY;heroes.forEach((h,i)=>h.classList.toggle('in',i<=Math.floor((y+vh*.6)/vh)));}
+  addEventListener('scroll',update,{passive:true});addEventListener('resize',update);update();
+
+(function(){
+  const el=document.getElementById('intro'); if(!el) return;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce||sessionStorage.getItem('introSeen')){el.remove();return;}
+  document.body.classList.add('intro-on');
+  const imgs=[1,2,3,4,5,6,7,8].map(n=>'img/0'+n+'.jpg'); imgs.forEach(s=>{const i=new Image();i.src=s;});
+  const vf=document.getElementById('vf'), ct=document.getElementById('ct'); const T=[];
+  const at=(ms,f)=>T.push(setTimeout(f,ms));
+  at(200,()=>el.classList.add('pop'));
+  imgs.forEach((s,i)=>at(1000+i*260,()=>{vf.style.backgroundImage='url('+s+')';ct.textContent='0'+(i+1)+' / 08';el.classList.add('count');}));
+  at(3200,()=>el.classList.add('dot'));
+  at(3700,()=>el.classList.add('logo'));
+  at(5900,done);
+  function done(){T.forEach(clearTimeout);sessionStorage.setItem('introSeen','1');el.classList.add('lift');document.body.classList.remove('intro-on');setTimeout(()=>el.remove(),1000);}
+  document.getElementById('skip').addEventListener('click',done);
+  el.addEventListener('click',e=>{if(e.target===el)done();});
+})();
+</script>
+</body>
+</html>

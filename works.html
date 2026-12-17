@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DANCHEONG · Works</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<style>@font-face{font-family:"Gmarket Sans";font-weight:300;src:url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansLight.woff") format("woff")}@font-face{font-family:"Gmarket Sans";font-weight:500;src:url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff") format("woff")}@font-face{font-family:"Gmarket Sans";font-weight:700;src:url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff") format("woff")}/* no-cut */
+.row{min-height:820px}
+.card.open{margin-top:0!important}
+</style>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#111;--grey:#6b6b6b;--ease:cubic-bezier(.2,.75,.2,1)}
+html,body{background:#fff;color:var(--ink);font-family:"Gmarket Sans",Pretendard,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.page{width:1728px;margin:0;position:relative;transform-origin:top left}
+header{display:flex;justify-content:space-between;align-items:center;height:84px;padding:0 96px 0 106px}
+.logo{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:500}
+.logo i{width:14px;height:14px;border-radius:50%;background:var(--ink)}
+nav{display:flex;gap:48px;font-size:17px;font-weight:500}
+nav a{color:inherit;text-decoration:none} nav a.lang{color:var(--grey)} nav a.on{text-decoration:underline;text-underline-offset:4px}
+.wintro{display:flex;justify-content:space-between;padding:40px 96px 0}
+.wintro .k{font-size:14px;color:var(--grey);font-weight:500;width:220px}
+.wintro .txt{width:620px;margin-right:auto}
+.wintro .en{font-size:22px;line-height:1.4;color:var(--grey);font-weight:500}
+.wintro .kr{font-size:16px;line-height:1.5;color:var(--grey);font-weight:300;margin-top:14px}
+.pills{display:flex;gap:4px;background:#f2f2f2;border-radius:8px;padding:6px;height:max-content}
+.pills button{border:0;background:none;border-radius:6px;padding:9px 14px 7px;font:500 13px "Gmarket Sans",Pretendard,sans-serif;display:flex;gap:6px;align-items:center;cursor:pointer}
+.pills button.on{background:var(--ink);color:#fff}
+.pills b{width:7px;height:7px;border-radius:50%;display:block}
+
+.strip{overflow-x:auto;overflow-y:visible;scrollbar-width:none;margin-top:0;padding:0 96px;scroll-behavior:smooth}
+.strip::-webkit-scrollbar{display:none}
+.row{display:flex;gap:24px;align-items:flex-start;width:max-content;padding-bottom:40px}
+.card{width:330px;flex:none;transition:width .55s var(--ease), margin-top .55s var(--ease)}
+.card .roomtag{height:26px;font-size:12px;font-weight:500;color:var(--rc);border-bottom:1px solid var(--rc);margin-bottom:8px;width:330px;visibility:hidden}
+.card.first .roomtag{visibility:visible}
+.card .lab{font-size:13px;font-weight:500;display:flex;align-items:center;gap:7px;height:17px;margin-bottom:8px;white-space:nowrap}
+.card .lab i{width:6px;height:6px;border-radius:50%;background:var(--rc)}
+.box{position:relative;width:100%;height:440px;cursor:pointer;transition:height .55s var(--ease)}
+.box>.thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .3s}
+.panel{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .35s .15s;background:#fff;
+       display:grid;grid-template-rows:56px 104px 1fr auto;border:1px solid var(--line)}
+.card.open{width:760px}
+.card.open .box{height:700px;cursor:default}
+.card.open .thumb{opacity:0}
+.card.open .panel{opacity:1;pointer-events:auto}
+.panel .hd{background:var(--c);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:0 22px;color:var(--on);font-size:13px;font-weight:500}
+.panel .hd button{background:none;border:0;color:inherit;font:400 26px/1 "Gmarket Sans",Pretendard,sans-serif;cursor:pointer}
+.panel .ti{background:var(--c);display:grid;grid-template-columns:1fr 1fr;color:var(--on);border-bottom:1px solid var(--line)}
+.panel .ti div{padding:22px 22px 0;font-size:28px;font-weight:700;line-height:1.15;letter-spacing:-.01em}
+.panel .ti div+div{border-left:1px solid var(--line)}
+.panel .bd{display:grid;grid-template-columns:290px 1fr;border-bottom:1px solid var(--line);min-height:0}
+.panel .bd img{width:290px;height:290px;object-fit:cover;border-right:1px solid var(--line)}
+.panel .bd .tx{padding:18px 24px;border-left:0;overflow:hidden}
+.panel .tx .en{font-size:15px;line-height:1.55;font-weight:500}
+.panel .tx .kr{font-size:14px;line-height:1.75;font-weight:400;margin-top:16px;word-break:keep-all}
+.panel .inf{display:grid;grid-template-columns:1fr 1fr}
+.panel .inf>div{padding:16px 22px 18px;display:grid;grid-template-columns:64px 1fr;row-gap:6px;font-size:12px;color:var(--ic);line-height:1.45}
+.panel .inf>div+div{border-left:1px solid var(--line)}
+.panel .inf b{font-weight:700}
+.panel .inf .r2{grid-column:1/-1;border-top:1px solid var(--line)}
+
+.bar{display:flex;align-items:center;gap:40px;padding:16px 96px 140px}
+.bar span{font-size:14px;font-weight:500;color:var(--grey);white-space:nowrap}
+.bar .n{color:var(--ink)}
+.prog{flex:1;display:flex;gap:4px}
+.prog i{height:3px;display:block;flex:3;opacity:.25;transition:opacity .3s}
+.prog i:last-child{flex:2}
+.prog i.on{opacity:1}
+.dim .card:not(.inroom){opacity:.25}
+.card{transition:width .55s var(--ease),opacity .3s}
+</style>
+<link rel="stylesheet" href="style.css">
+<style>body{background:#fff}.page{margin-top:max(56px,calc(84*var(--u)))!important}</style>
+</head>
+<body>
+<header class="nav"><a class="logo" href="index.html"><i></i>DANCHEONG</a><ul><li><a href="index.html">Home</a></li><li><a href="exhibition.html">Exhibition</a></li><li><a href="works.html" class="on">Works</a></li><li><a href="visit.html">Visit</a></li><li><a href="type.html">Type</a></li><li><a class="lang" href="works-ko.html">KR / EN</a></li></ul></header>
+<div class="page" id="page">
+<section class="wintro">
+  <div class="k">WORKS</div>
+  <div class="txt">
+    <p class="en">Eight patterns, hung the way the palace hangs them. Scroll sideways and the cards climb: eye level first, then the beams, then the ceiling.</p>
+  </div>
+  </section>
+<div class="strip" id="strip"><div class="row" id="row"></div></div>
+<div class="bar"><span>←&nbsp; Scroll to walk through the rooms &nbsp;→</span>
+  <div class="prog" id="prog"><i style="background:#ED6442"></i><i style="background:#A64432"></i><i style="background:#20594D"></i></div>
+  <span class="n">01 — 08</span></div>
+</div>
+
+<script>
+const RC=["#ED6442","#A64432","#20594D"];
+const RN=[["Room 1 · Eye level","제1실 · 눈높이"],["Room 2 · Look up","제2실 · 올려다보기"],["Room 3 · Overhead","제3실 · 머리 위"]];
+// c = panel colour, on = text on panel colour, ic = info text, line = grid line tint
+const W=[
+ {n:"01",en:"Daeryang Meoricho",kr:"대량머리초",r:0,c:"#ED6442",on:"#111",ic:"#ED6442",line:"#F3B3A2",site:"Injeongjeon Hall, Changdeokgung",sk:"창덕궁 인정전",
+  pe:"Meoricho is the pattern painted on the ends of beams. On the great beam (daeryang) it opens like a flower at the point where the timber meets the light, framing each end of the hall.",pk:"머리초는 부재의 양 끝에 그리는 문양입니다. 대들보 끝에서 꽃처럼 펼쳐지며 건물의 머리를 장식합니다."},
+ {n:"02",en:"Dulle Bansokcho",kr:"둘레방석초",r:0,c:"#ED6442",on:"#111",ic:"#ED6442",line:"#F3B3A2",site:"Geunjeongjeon Hall, Gyeongbokgung",sk:"경복궁 근정전",
+  pe:"A cushion-shaped motif with a ring of petals around a central flower. Repeated along the timber, it gives the eye a place to rest between busier bands.",pk:"방석 모양의 꽃무늬를 꽃잎 테두리가 감싸는 문양입니다. 반복되며 화려한 띠 사이에 쉼을 줍니다."},
+ {n:"03",en:"Dulle Bansokcho, circular",kr:"둘레방석초 (원형)",r:0,c:"#ED6442",on:"#111",ic:"#ED6442",line:"#F3B3A2",site:"Panels between the rafters",sk:"서까래 사이 판재",
+  pe:"The same cushion pattern drawn as a full circle, painted on the small boards between rafters. Seen from the ground, the circles line up like a row of lanterns.",pk:"같은 방석초를 둥글게 그려 서까래 사이 판재에 올렸습니다. 아래에서 보면 등불이 줄지어 선 듯합니다."},
+ {n:"04",en:"Yeonhwa",kr:"연화",r:1,c:"#A64432",on:"#fff",ic:"#A64432",line:"#E3BDB5",site:"Okdang, Changdeokgung",sk:"창덕궁 옥당",
+  pe:"The lotus, a flower that rises clean from muddy water. In dancheong it often sits at the centre of a composition, its petals counted out in alternating tones.",pk:"진흙에서 맑게 피어나는 연꽃입니다. 단청에서는 주로 문양의 중심에 놓이며, 꽃잎을 번갈아 색칠해 표현합니다."},
+ {n:"05",en:"Paryeonhwa",kr:"파련화",r:1,c:"#A64432",on:"#fff",ic:"#A64432",line:"#E3BDB5",site:"Palace architecture",sk:"궁궐 건축",
+  pe:"A lotus drawn with curling, wave-like petals. The flower is turned into rhythm, so it reads clearly even from far below.",pk:"꽃잎을 물결처럼 말아 그린 연꽃 문양입니다. 꽃이 리듬이 되어 멀리 아래에서도 또렷하게 읽힙니다."},
+ {n:"06",en:"Bakjwi Geumdo",kr:"박쥐금도",r:1,c:"#A64432",on:"#fff",ic:"#A64432",line:"#E3BDB5",site:"Palace architecture and crafts",sk:"궁궐 건축과 공예",
+  pe:"The bat shares its sound with the character for good fortune (bok). Hidden in the repeat, it turns a field of colour into a wish.",pk:"박쥐(蝠)는 복(福)과 소리가 같아 복을 비는 뜻을 담습니다. 반복되는 무늬 속에 소원이 숨어 있습니다."},
+ {n:"07",en:"Banjacho",kr:"반자초 · 명정전",r:2,c:"#20594D",on:"#fff",ic:"#20594D",line:"#B5CDC6",site:"Myeongjeongjeon Hall, Changgyeonggung",sk:"창경궁 명정전",
+  pe:"Banjacho fills the coffered panels of a ceiling. Here soft greens and flowers spread like a garden laid over your head.",pk:"반자초는 천장 반자 칸을 채우는 문양입니다. 부드러운 초록과 꽃이 머리 위 정원처럼 펼쳐집니다."},
+ {n:"08",en:"Banjacho",kr:"반자초 · 경회루",r:2,c:"#20594D",on:"#fff",ic:"#20594D",line:"#B5CDC6",site:"Gyeonghoeru Pavilion, Gyeongbokgung",sk:"경복궁 경회루",
+  pe:"A ceiling panel from the royal banquet pavilion: flowers on a dark ground, bordered in bright bands. Look straight up to see it as it was meant.",pk:"왕실 연회가 열리던 누각의 천장 반자입니다. 어두운 바탕 위의 꽃과 선명한 띠를 고개를 끝까지 들어 보세요."}];
+const STEP=110, row=document.getElementById('row');
+W.forEach((w,i)=>{
+  const first = i===0 || W[i-1].r!==w.r;
+  const el=document.createElement('article');
+  el.className='card'+(first?' first':''); el.dataset.r=w.r;
+  el.style.cssText=`--rc:${RC[w.r]};--c:${w.c};--on:${w.on};--ic:${w.ic};--line:${w.line};margin-top:${(2-w.r)*STEP}px`;
+  el.innerHTML=`
+   <div class="roomtag">${RN[w.r][0]}</div>
+   <div class="lab"><i></i>${w.n}&nbsp; ${w.en}</div>
+   <div class="box" tabindex="0" role="button" aria-label="Open ${w.n} ${w.en}">
+     <img class="thumb" src="img/${w.n}.jpg" alt="${w.en}">
+     <div class="panel">
+       <div class="hd"><span>${RN[w.r][0]} · ${RN[w.r][1]}</span><button aria-label="Close">×</button></div>
+       <div class="ti"><div>${w.n} ${w.en}</div><div>${w.n} ${w.kr}</div></div>
+       <div class="bd"><img src="img/${w.n}.jpg" alt=""><div class="tx"><p class="en">${w.pe}</p><p class="kr">${w.pk}</p></div></div>
+       <div class="inf">
+         <div><b>원래 위치</b><span>${w.sk}<br>${w.site}</span><b>전시실</b><span>${RN[w.r][1]}<br>${RN[w.r][0]}</span></div>
+         <div><b>전시기간</b><span>2027. 02. 12(금) – 04. 18(일)</span><b>운영시간</b><span>10:00 – 18:00 (월요일 휴관)</span></div>
+         <div class="r2"><b>전시장소</b><span>국립고궁박물관 기획전시실<br>National Palace Museum of Korea</span></div>
+       </div>
+     </div>
+   </div>`;
+  const box=el.querySelector('.box');
+  box.addEventListener('click',e=>{
+    if(e.target.closest('button')){ el.classList.remove('open'); e.stopPropagation(); return; }
+    if(el.classList.contains('open')) return;
+    row.querySelectorAll('.open').forEach(o=>o.classList.remove('open'));
+    el.classList.add('open');
+    setTimeout(()=>{ const s=document.getElementById('strip'); const x=el.offsetLeft-96; if(x<s.scrollLeft||x+760>s.scrollLeft+s.clientWidth) s.scrollTo({left:x}); },120);
+  });
+  box.addEventListener('keydown',e=>{ if(e.key==='Enter') box.click(); });
+  row.appendChild(el);
+});
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') row.querySelectorAll('.open').forEach(o=>o.classList.remove('open')); });
+// progress
+const strip=document.getElementById('strip'), prog=[...document.querySelectorAll('#prog i')];
+function upd(){ const mid=strip.scrollLeft+strip.clientWidth/2; let r=0;
+  row.querySelectorAll('.card').forEach(c=>{ if(c.offsetLeft<=mid) r=+c.dataset.r; });
+  prog.forEach((p,i)=>p.classList.toggle('on',i<=r)); }
+strip.addEventListener('scroll',upd,{passive:true}); upd();
+// mouse wheel scrolls sideways
+strip.addEventListener('wheel',e=>{ if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){ strip.scrollLeft+=e.deltaY; e.preventDefault(); } },{passive:false});
+// scale the 1728 design to the window width
+function fit(){ const p=document.getElementById('page'); const k=Math.min(innerWidth/1728,(innerHeight-Math.max(56,innerWidth*84/1728))/p.offsetHeight); p.style.marginLeft=Math.max(0,(innerWidth-1728*k)/2)+'px'; p.style.transform=`scale(${k})`; document.body.style.height=(p.offsetHeight*k)+'px'; }
+addEventListener('resize',fit); fit();
+</script>
+</body>
+</html>
